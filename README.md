@@ -148,7 +148,7 @@ The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software tha
 1. Select the same **Radio version** and COM port. Leave the file box empty. For NRF 0.27, **Original PTT** restores the original factory button assignment. **PTT fixed** restores stock with the button correction.
 2. Put the radio in **UPDATE** mode as described above. Click the red **Recovery** button and read the selected recovery file name before confirming.
 3. Wait for the final acknowledgement and restart. Check **Radio Info** and your channel settings. Restoring firmware does not restore a saved channel backup.
-[!DO NOT UNPLUG THE CABLE, TURN OFF THE RADIO OR LET THE PC GO TO SLEEP DURING A WRITE. A DARK DISPLAY ALONE DOES NOT MEAN THE WRITE HAS STOPPED.] [!CAUTION]
+
 ## If a flash fails
 
 **First check the last line of the activity log.** If the transfer is running, leave it alone. Once it has stopped, keep the cable connected and click **Export log**. Save the original log before starting another attempt.
