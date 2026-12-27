@@ -90,7 +90,7 @@ These are approximate times while the radio is idle. Longer sleep periods can de
 
 **Before downloading, open Radio Info and photograph the version information.** Keep it with your channel backup. If you cannot establish which row matches your radio, stop. The flasher cannot read the radio's version for you.
 
-Download the [SuperMini Flasher for Windows](SuperMini-Flasher.exe) and **one SuperMini file** from the table. Stock recovery images are built into the flasher.
+Download the [SuperMini Flasher for Windows](SuperMini-Flasher.exe) and **one SuperMini file** from the table.
 
 | Your original radio | Install SuperMini |
 | --- | --- |
@@ -113,7 +113,7 @@ All four SuperMini files use the same button mapping. The intended arrangement i
 
 ### What the SuperMini Flasher does
 
-The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software that runs your radio. It works offline and includes stock recovery images. It does not back up your saved channels or tell you which radio version you own.
+The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software that runs your radio. It works offline. It does not back up your saved channels or tell you which radio version you own.
 
 | Button | When to use it | Where the firmware comes from |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software tha
 
 ## Verification
 
-Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your download against the selected profile. The [SHA-256 checksums](SHA256SUMS.txt) also include the four stock recovery files.
+Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your download against the selected profile.
 
 | File | Size in bytes | SHA-256 |
 | --- | ---: | --- |
