@@ -119,6 +119,8 @@ All four SuperMini files use the same button mapping. The intended arrangement i
 
 The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software that runs your radio. It works offline. It does not back up your saved channels or tell you which radio version you own.
 
+**Slow transfer** lets you select 9,600 baud for Upgrade or Recovery. Allow about 10 minutes. Normal transfers use 38,400 baud. Advanced Rescue and interrupted loader sessions automatically use 9,600 baud. A slower transfer cannot compensate for a loose plug.
+
 | Button | When to use it | Where the firmware comes from |
 | --- | --- | --- |
 | **Check file** | Check a download without writing to the radio. | The file selected with **Browse**. |
@@ -185,7 +187,7 @@ Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your d
 
 | File | Size in bytes | SHA-256 |
 | --- | ---: | --- |
-| SuperMini-Flasher.exe | 1,938,944 | `55e6472994b5d6d1cd3c80cd64be81f2157fb69aedca8ae375ad502eb63ba9bd` |
+| SuperMini-Flasher.exe | 1,938,944 | `ad20602e8851a35ed6d7144c6cbc5374f3bf7713ed369dd79484ded2731c5017` |
 | SuperMini-NRF-0.26-HW1.0.ufw | 520,704 | `3e29a6564e5381e551879afe699f97a0c3c75b6cc9c7142a9f5f4b1f5dc1dc08` |
 | SuperMini-NRF-0.27-HW1.7.ufw | 520,704 | `433c2b8233fefab593b89a5eccddebc5a77089cbcc847757a718ca813d29f052` |
 | SuperMini-NRFB-0.04-HW1.7.ufw | 520,704 | `e95e2965d8a74cfa8bc11228b2bbf739520d184b008ef74ebd1e012429559ab2` |
