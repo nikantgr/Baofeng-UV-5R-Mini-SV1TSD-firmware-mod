@@ -18,13 +18,25 @@
 
 ## Features
 
-Find a signal across a wide band, zoom in on nearby activity and watch it move down the Waterfall. Or skip the search and listen to a preset list straight away. **SuperMini puts seven apps on the first menu item of your UV-5R Mini.** You can switch between both display themes without flashing again.
+Find a signal across a wide band, zoom in on nearby activity and watch it move down the Waterfall. Or skip the search and listen to a preset list straight away. **SuperMini puts seven apps on the first menu item of your UV-5R Mini.** You can switch between three display themes without flashing again.
 
 [Download SuperMini](#download) · [Installation](#installation) · [Recover a failed flash](#if-a-flash-fails) · [Apps manual](SV1TSD-apps-manual.md)
 
-### See the apps in both themes
+### Three display themes
 
-Open **MENU → Radio Set → Theme**, choose **Original** or **DayWalker**, confirm and exit the menu. The radio remembers your choice. Both themes keep the graphs on a dark background.
+| Theme | What you see |
+| --- | --- |
+| **Original** | The familiar dark Baofeng display with colour icons. |
+| **DayWalker** | A bright green LCD-style background with dark lettering. |
+| **RedOctober** | Red text and icons on black, with darker red highlights for the selected menu or app row. |
+
+Open **MENU → Radio Set → Theme**, choose a theme and press **MENU** to confirm. The radio remembers your choice when you switch it off.
+
+Palantir, Spectrum and Waterfall keep the same graph colours in all three themes, so you can switch themes without having to relearn the signal colours.
+
+**Going back to older firmware?** Select **Original** before flashing and check your **Long SK1** setting afterwards.
+
+### App previews in Original and DayWalker
 
 These previews use the Mini’s display code with example signals, reception history and message text. Click an app name for its controls.
 
@@ -145,7 +157,7 @@ The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software tha
 4. **Enter UPDATE mode.** With the radio off, hold **PTT-A** and **=** together and switch on. Release both keys when the computer symbol and **UPDATE...** appear. If the normal screen appears, release the buttons and switch off. Confirm the update key combination for your particular radio before proceeding.
 5. **Click Upgrade.** Read the confirmations. Check the file, port, radio version and battery before agreeing. The flasher contacts the radio and hands the transfer to its built-in updater, also called the loader.
 6. **Wait for the final message.** The two recorded upgrades took about **three minutes** each. The log can pause during the initial handshake. At **100%**, the PC has served the data and the radio still has to report its result. Wait for **Session complete** and check that the radio restarts.
-7. **Check the radio.** Look for **SV1TSD FW1** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
+7. **Check the radio.** Look for **SV1TSD SM2** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
 
 **DO NOT UNPLUG THE CABLE, TURN OFF THE RADIO OR LET THE PC GO TO SLEEP DURING A WRITE. A DARK DISPLAY ALONE DOES NOT MEAN THE WRITE HAS STOPPED.**
 
@@ -188,10 +200,10 @@ Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your d
 | File | Size in bytes | SHA-256 |
 | --- | ---: | --- |
 | SuperMini-Flasher.exe | 1,938,944 | `ad20602e8851a35ed6d7144c6cbc5374f3bf7713ed369dd79484ded2731c5017` |
-| SuperMini-NRF-0.26-HW1.0.ufw | 520,704 | `3e29a6564e5381e551879afe699f97a0c3c75b6cc9c7142a9f5f4b1f5dc1dc08` |
-| SuperMini-NRF-0.27-HW1.7.ufw | 520,704 | `433c2b8233fefab593b89a5eccddebc5a77089cbcc847757a718ca813d29f052` |
-| SuperMini-NRFB-0.04-HW1.7.ufw | 520,704 | `e95e2965d8a74cfa8bc11228b2bbf739520d184b008ef74ebd1e012429559ab2` |
-| SuperMini-NRFB-0.05-HW1.7.ufw | 520,704 | `5b13eef9443c15b1ac3913778a63d5b6c7c87be35f169001c0546d87c2e6f800` |
+| SuperMini-NRF-0.26-HW1.0.ufw | 520,704 | `82fd898b8048568cd78abf1e55a1436aef2fcf151efe30eaa57adebdec84c2ec` |
+| SuperMini-NRF-0.27-HW1.7.ufw | 520,704 | `af31b6225ee0fb123fe4a58625c38ac3476813033bb42856868841c186e97ece` |
+| SuperMini-NRFB-0.04-HW1.7.ufw | 520,704 | `8cafc49c4cb497783076e44dbe5398fccf99e72a7d19f929a154d7caeedc07d2` |
+| SuperMini-NRFB-0.05-HW1.7.ufw | 520,704 | `6be30446a6c389a58e44f09dea8b3101c43372be26d487c9a9c18082b8c20f36` |
 
 The radios acknowledged complete SuperMini upgrades on **NRF 0.27** and **NRFB 0.05** with the RC1 flasher. Treat **NRF 0.26** and **NRFB 0.04** as experimental. A successful transfer does not verify every feature. Power Save timings and physical button assignments still need checks on individual radios.
 
