@@ -20,7 +20,7 @@
 
 Find a signal across a wide band, zoom in on nearby activity and watch it move down the Waterfall. Or skip the search and listen to a preset list straight away. **SuperMini puts seven apps on the first menu item of your UV-5R Mini.** You can switch between three display themes without flashing again.
 
-[Download SuperMini](#download) · [Installation](#installation) · [Recover a failed flash](#if-a-flash-fails) · [Apps manual](SV1TSD-apps-manual.md)
+This README covers downloading, installation and recovery. App instructions are in `SV1TSD-apps-manual.md`.
 
 ### Three display themes
 
@@ -38,18 +38,18 @@ Palantir, Spectrum and Waterfall keep the same graph colours in all three themes
 
 ### App previews in Original and DayWalker
 
-These previews use the Mini’s display code with example signals, reception history and message text. Click an app name for its controls.
+These previews use the Mini’s display code with example signals, reception history and message text. The control instructions for each app are in `SV1TSD-apps-manual.md`.
 
 | Original · dark | DayWalker · green LCD | What you can do |
 | :---: | :---: | :--- |
-| <img src="images/apps-dark.png" width="160" alt="Apps in Original"> | <img src="images/apps.png" width="160" alt="Apps in DayWalker"> | **[Apps](SV1TSD-apps-manual.md#open-an-app)**<br>Press **MENU → Apps → MENU**. Use **UP/DOWN** to choose an app. The screen stays on until you leave Apps. |
-| <img src="images/palantir-dark.png" width="160" alt="Palantir in Original"> | <img src="images/palantir.png" width="160" alt="Palantir in DayWalker"> | **[Palantir](SV1TSD-apps-manual.md#1-palantir)**<br>Search **108–520 MHz** for activity. The bars remember peaks as the radio sweeps. Press **3** to listen to the strongest frequency found. |
-| <img src="images/last-heard-dark.png" width="160" alt="Last Heard in Original"> | <img src="images/last-heard.png" width="160" alt="Last Heard in DayWalker"> | **[Last Heard](SV1TSD-apps-manual.md#2-last-heard)**<br>Watch A and B and review the **last seven receptions**. See which line was active, how long the signal lasted and how recently you heard it. |
-| <img src="images/spectrum-dark.png" width="160" alt="Spectrum in Original"> | <img src="images/spectrum.png" width="160" alt="Spectrum in DayWalker"> | **[Spectrum](SV1TSD-apps-manual.md#3-spectrum)**<br>Compare signals around a frequency. Narrow the view to **400 kHz** for a closer look or widen it to **6.4 MHz**. Press **1** to listen at the centre. |
-| <img src="images/waterfall-dark.png" width="160" alt="Waterfall in Original"> | <img src="images/waterfall.png" width="160" alt="Waterfall in DayWalker"> | **[Waterfall](SV1TSD-apps-manual.md#4-waterfall)**<br>Spot short calls and recurring signals. New activity appears at the top. Press **#** to freeze the picture for a closer look. |
-| <img src="images/frequency-list-dark.png" width="160" alt="Frequency List in Original"> | <img src="images/frequency-list.png" width="160" alt="Frequency List in DayWalker"> | **[Frequency List](SV1TSD-apps-manual.md#5-frequency-list)**<br>Explore **965 entries in 24 groups**, starting with PMR446 and Marine Greece. Open a group and press **3** to scan without changing your memories. |
-| <img src="images/cw-beacon-dark.png" width="160" alt="CW Beacon in Original"> | <img src="images/cw-beacon.png" width="160" alt="CW Beacon in DayWalker"> | **[CW Beacon](SV1TSD-apps-manual.md#6-cw-beacon)**<br>Type a Morse message and hear it locally with **4 PLAY**. Send once or repeat every **1–30 minutes**. **⚠️ 1 ARM starts a real transmission on release when a message is ready.** |
-| <img src="images/ham-reference-dark.png" width="160" alt="Ham Reference in Original"> | <img src="images/ham-reference.png" width="160" alt="Ham Reference in DayWalker"> | **[Ham Reference](SV1TSD-apps-manual.md#7-ham-reference)**<br>Look up the phonetic alphabet, Q codes, signal reports and Morse right on the radio. |
+| <img src="images/apps-dark.png" width="160" alt="Apps in Original"> | <img src="images/apps.png" width="160" alt="Apps in DayWalker"> | **Apps** (see `SV1TSD-apps-manual.md`, “Open an App”).<br>Press **MENU → Apps → MENU**. Use **UP/DOWN** to choose an app. The screen stays on until you leave Apps. |
+| <img src="images/palantir-dark.png" width="160" alt="Palantir in Original"> | <img src="images/palantir.png" width="160" alt="Palantir in DayWalker"> | **Palantir** (see `SV1TSD-apps-manual.md`, “Palantir”).<br>Search **108–520 MHz** for activity. The bars remember peaks as the radio sweeps. Press **3** to listen to the strongest frequency found. |
+| <img src="images/last-heard-dark.png" width="160" alt="Last Heard in Original"> | <img src="images/last-heard.png" width="160" alt="Last Heard in DayWalker"> | **Last Heard** (see `SV1TSD-apps-manual.md`, “Last Heard”).<br>Watch A and B and review the **last seven receptions**. See which line was active, how long the signal lasted and how recently you heard it. |
+| <img src="images/spectrum-dark.png" width="160" alt="Spectrum in Original"> | <img src="images/spectrum.png" width="160" alt="Spectrum in DayWalker"> | **Spectrum** (see `SV1TSD-apps-manual.md`, “Spectrum”).<br>Compare signals around a frequency. Narrow the view to **400 kHz** for a closer look or widen it to **6.4 MHz**. Press **1** to listen at the centre. |
+| <img src="images/waterfall-dark.png" width="160" alt="Waterfall in Original"> | <img src="images/waterfall.png" width="160" alt="Waterfall in DayWalker"> | **Waterfall** (see `SV1TSD-apps-manual.md`, “Waterfall”).<br>Spot short calls and recurring signals. New activity appears at the top. Press **#** to freeze the picture for a closer look. |
+| <img src="images/frequency-list-dark.png" width="160" alt="Frequency List in Original"> | <img src="images/frequency-list.png" width="160" alt="Frequency List in DayWalker"> | **Frequency List** (see `SV1TSD-apps-manual.md`, “Frequency List”).<br>Explore **965 entries in 24 groups**, starting with PMR446 and Marine Greece. Open a group and press **3** to scan without changing your memories. |
+| <img src="images/cw-beacon-dark.png" width="160" alt="CW Beacon in Original"> | <img src="images/cw-beacon.png" width="160" alt="CW Beacon in DayWalker"> | **CW Beacon** (see `SV1TSD-apps-manual.md`, “CW Beacon”).<br>Type a Morse message and hear it locally with **4 PLAY**. Send once or repeat every **1–30 minutes**. **⚠️ 1 ARM starts a real transmission on release when a message is ready.** |
+| <img src="images/ham-reference-dark.png" width="160" alt="Ham Reference in Original"> | <img src="images/ham-reference.png" width="160" alt="Ham Reference in DayWalker"> | **Ham Reference** (see `SV1TSD-apps-manual.md`, “Ham Reference”).<br>Look up the phonetic alphabet, Q codes, signal reports and Morse right on the radio. |
 
 ### Faster scanning
 
@@ -96,22 +96,22 @@ Open **MENU → Radio Set → Power Save**. Start with **1:2** for the old ON se
 
 These are approximate times while the radio is idle. Longer sleep periods can delay reception or miss short calls. Check this setting again after using programming software that only offers ON and OFF.
 
-🟢 **Want to support the project?** [Support my work via Revolut](https://revolut.me/nikant) or [visit my YouTube channel](https://www.youtube.com/channel/UCbb4b17a6BT-16o8q-AkYsw?sub_confirmation=1). Thank you! 🙏
+🟢 **Want to support the project?** Support my work via Revolut or visit my YouTube channel. Thank you! 🙏
 
 ## Download
 
 **Before downloading, open Radio Info and photograph the version information.** Keep it with your channel backup. If you cannot establish which row matches your radio, stop. The flasher cannot read the radio's version for you.
 
-Download the [SuperMini Flasher for Windows](SuperMini-Flasher.exe) and **one SuperMini file** from the table.
+Open the repository’s **Releases** section. Download `SuperMini-Flasher.exe` for Windows and **exactly one SuperMini `.ufw` file** from the table below. Download the files from the release assets, not from the repository file list.
 
 | Your original radio | Install SuperMini |
 | --- | --- |
-| **NRF 0.26 · HW 1.0** | [SuperMini 0.26](SuperMini-NRF-0.26-HW1.0.ufw) |
-| **NRF 0.27 · HW 1.7** | [SuperMini 0.27 · PTT fixed](SuperMini-NRF-0.27-HW1.7.ufw) |
-| **NRFB 0.04 · HW 1.7** | [SuperMini 0.04](SuperMini-NRFB-0.04-HW1.7.ufw) |
-| **NRFB 0.05 · HW 1.7** | [SuperMini 0.05](SuperMini-NRFB-0.05-HW1.7.ufw) |
+| **NRF 0.26 · HW 1.0** | `SuperMini-NRF-0.26-HW1.0.ufw` |
+| **NRF 0.27 · HW 1.7** | `SuperMini-NRF-0.27-HW1.7.ufw` (PTT fixed) |
+| **NRFB 0.04 · HW 1.7** | `SuperMini-NRFB-0.04-HW1.7.ufw` |
+| **NRFB 0.05 · HW 1.7** | `SuperMini-NRFB-0.05-HW1.7.ufw` |
 
-**NRF and NRFB are different.** Hardware 1.7 alone is insufficient to choose a file. On GitHub, open the file and choose **Download raw file** if the download does not start automatically.
+**NRF and NRFB are different.** Hardware 1.7 alone is insufficient to choose a file. Download the matching `.ufw` from the **release assets**. Do not download a different radio family or hardware version.
 
 **NRF 0.27 owners:** Choose **PTT fixed** in the flasher for SuperMini. Choose **Original PTT** to restore the original factory assignment. The original factory file can reverse the two buttons again.
 
@@ -125,11 +125,11 @@ All four SuperMini files use the same button mapping. The intended arrangement i
 > **BEFORE PROGRAMMING OR FLASHING FIRMWARE, PRESS BOTH CABLE PLUGS FIRMLY AND STRAIGHT INTO THE RADIO UNTIL FULLY SEATED. THE SOCKETS CAN BE VERY TIGHT. DO NOT FORCE THE PLUGS.**
 > A LOOSE CONNECTION CAN CAUSE TIMEOUTS OR INTERRUPT A FIRMWARE WRITE, LEAVING THE SCREEN BLACK. IF THE CONNECTION ONLY WORKS WHILE YOU HOLD THE PLUG IN, DO NOT START A WRITE. KEEP THE CABLE STILL THROUGHOUT THE TRANSFER.
 
-**Already dealing with a failed flash?** [Go straight to the recovery guide](#if-a-flash-fails).
+**Already dealing with a failed flash?** Go straight to the recovery guide.
 
 ### What the SuperMini Flasher does
 
-The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software that runs your radio. It works offline. It does not back up your saved channels or tell you which radio version you own.
+The `SuperMini-Flasher.exe` Windows utility installs firmware, the software that runs your radio. It works offline. It does not back up your saved channels or tell you which radio version you own.
 
 **Slow transfer** lets you select 9,600 baud for Upgrade or Recovery. Allow about 10 minutes. Normal transfers use 38,400 baud. Advanced Rescue and interrupted loader sessions automatically use 9,600 baud. A slower transfer cannot compensate for a loose plug.
 
@@ -147,17 +147,17 @@ The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software tha
 
 - Photograph **Radio Info** while the radio still works. Save your channels and settings with your usual programming software, then close it.
 - Fully charge the battery. Keep the PC plugged in and awake. Use a suitable dummy load or set the radio to low power as requested by the flasher.
-- Save the flasher, this guide and your chosen UFW together. Keep the file after the upgrade in case you need it again.
+- Save `SuperMini-Flasher.exe`, this guide and your chosen UFW together. Keep the file after the upgrade in case you need it again.
 
 ### Install SuperMini on a working radio
 
-1. **Pick the right file.** Find your exact family, version and hardware in the [download table](#download). For example, an **NRFB 0.05 HW 1.7** radio needs **SuperMini-NRFB-0.05-HW1.7.ufw**. For **NRF 0.27** SuperMini, select **PTT fixed**.
+1. **Pick the right file.** Find your exact family, version and hardware in the download table. For example, an **NRFB 0.05 HW 1.7** radio needs **SuperMini-NRFB-0.05-HW1.7.ufw**. For **NRF 0.27** SuperMini, select **PTT fixed**.
 2. **Find the cable.** Open **SuperMini-Flasher.exe** and look at the **Programming cable** list. Plug the USB programming cable into your PC and click **Refresh ports**. Select the COM port that appeared. Your port number may differ from someone else’s. With the radio off, seat both plugs fully in the radio.
 3. **Check the file.** Select **Radio version**, click **Browse**, choose your `.ufw` and click **Check file**. Look for **UFW checks passed**. If the check fails, stop and check the download and version. Do not select another model just to pass the check.
 4. **Enter UPDATE mode.** With the radio off, hold **PTT-A** and **=** together and switch on. Release both keys when the computer symbol and **UPDATE...** appear. If the normal screen appears, release the buttons and switch off. Confirm the update key combination for your particular radio before proceeding.
 5. **Click Upgrade.** Read the confirmations. Check the file, port, radio version and battery before agreeing. The flasher contacts the radio and hands the transfer to its built-in updater, also called the loader.
 6. **Wait for the final message.** The two recorded upgrades took about **three minutes** each. The log can pause during the initial handshake. At **100%**, the PC has served the data and the radio still has to report its result. Wait for **Session complete** and check that the radio restarts.
-7. **Check the radio.** Look for **SV1TSD SM2** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
+7. **Check the radio.** Look for **SV1TSD SM*** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
 
 **DO NOT UNPLUG THE CABLE, TURN OFF THE RADIO OR LET THE PC GO TO SLEEP DURING A WRITE. A DARK DISPLAY ALONE DOES NOT MEAN THE WRITE HAS STOPPED.**
 
@@ -197,14 +197,6 @@ The [Windows flasher](SuperMini-Flasher.exe) installs firmware, the software tha
 
 Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your download against the selected profile.
 
-| File | Size in bytes | SHA-256 |
-| --- | ---: | --- |
-| SuperMini-Flasher.exe | 1,938,944 | `ad20602e8851a35ed6d7144c6cbc5374f3bf7713ed369dd79484ded2731c5017` |
-| SuperMini-NRF-0.26-HW1.0.ufw | 520,704 | `82fd898b8048568cd78abf1e55a1436aef2fcf151efe30eaa57adebdec84c2ec` |
-| SuperMini-NRF-0.27-HW1.7.ufw | 520,704 | `af31b6225ee0fb123fe4a58625c38ac3476813033bb42856868841c186e97ece` |
-| SuperMini-NRFB-0.04-HW1.7.ufw | 520,704 | `8cafc49c4cb497783076e44dbe5398fccf99e72a7d19f929a154d7caeedc07d2` |
-| SuperMini-NRFB-0.05-HW1.7.ufw | 520,704 | `6be30446a6c389a58e44f09dea8b3101c43372be26d487c9a9c18082b8c20f36` |
-
 The radios acknowledged complete SuperMini upgrades on **NRF 0.27** and **NRFB 0.05** with the RC1 flasher. Treat **NRF 0.26** and **NRFB 0.04** as experimental. A successful transfer does not verify every feature. Power Save timings and physical button assignments still need checks on individual radios.
 
 ## Copyright and Licensing
@@ -213,8 +205,8 @@ Copyright © 2026 Nikos Kantarakias.
 
 Original SV1TSD contributions and documentation are reserved by their respective copyright holders except where a separate licence applies. Please obtain permission before redistributing or modifying reserved materials.
 
-SuperMini adapts app concepts and frequency data from [UV-5R-Mini-Apps](https://github.com/MegaTheLEGEND/UV-5R-Mini-Apps) by MegaTheLEGEND and contributors. See the [full licence, including the Commons Clause and credit condition](licenses/APPS-LICENSE.md). Keep this credit, the repository link and the licence with shared builds.
+SuperMini adapts app concepts and frequency data from UV-5R-Mini-Apps by MegaTheLEGEND and contributors. See the full licence, including the Commons Clause and credit condition. Keep this credit and the licence with shared builds.
 
-See [Third-party notices](licenses/THIRD-PARTY-NOTICES.md) for the Windows flasher licences and the source download for its serial communication library.
+See `licenses/THIRD-PARTY-NOTICES.md` for the Windows flasher licences and the source download for its serial communication library.
 
 Manufacturer firmware and third-party materials remain the property of their respective rights holders. This independent project is not affiliated with or endorsed by Baofeng.
