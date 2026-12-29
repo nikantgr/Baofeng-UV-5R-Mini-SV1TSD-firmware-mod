@@ -34,7 +34,7 @@ Open **MENU → Radio Set → Theme**, choose a theme and press **MENU** to conf
 
 Palantir, Spectrum and Waterfall keep the same graph colours in all three themes, so you can switch themes without having to relearn the signal colours.
 
-**Going back to older firmware?** Select **Original** before flashing and check your **Long SK1** setting afterwards.
+**Going back to older firmware?** Set **AM Fix** to **ON**, choose **Original** and exit the menu before flashing. Check both SK1 settings afterwards.
 
 ### App previews in Original and DayWalker
 
@@ -50,6 +50,12 @@ These previews use the Mini’s display code with example signals, reception his
 | <img src="images/frequency-list-dark.png" width="160" alt="Frequency List in Original"> | <img src="images/frequency-list.png" width="160" alt="Frequency List in DayWalker"> | **Frequency List** (see `SV1TSD-apps-manual.md`, “Frequency List”).<br>Explore **965 entries in 24 groups**, starting with PMR446 and Marine Greece. Open a group and press **3** to scan without changing your memories. |
 | <img src="images/cw-beacon-dark.png" width="160" alt="CW Beacon in Original"> | <img src="images/cw-beacon.png" width="160" alt="CW Beacon in DayWalker"> | **CW Beacon** (see `SV1TSD-apps-manual.md`, “CW Beacon”).<br>Type a Morse message and hear it locally with **4 PLAY**. Send once or repeat every **1–30 minutes**. **⚠️ 1 ARM starts a real transmission on release when a message is ready.** |
 | <img src="images/ham-reference-dark.png" width="160" alt="Ham Reference in Original"> | <img src="images/ham-reference.png" width="160" alt="Ham Reference in DayWalker"> | **Ham Reference** (see `SV1TSD-apps-manual.md`, “Ham Reference”).<br>Look up the phonetic alphabet, Q codes, signal reports and Morse right on the radio. |
+
+### Airband AM Fix
+
+Open **MENU → Radio Set → AM Fix**, just above **Reset**. Choose **ON** or **OFF**, press **MENU** to confirm and exit the menu to save.
+
+**ON** is the default. It changes the receiver filter and reduces gain when a strong airband signal could distort speech. Choose **OFF** to compare with the original sound on the same frequency. AM Fix works on the main radio when it is already receiving AM from 118 MHz. The usual automatic switch to FM at 136 MHz stays the same.
 
 ### Faster scanning
 
@@ -157,7 +163,7 @@ The `SuperMini-Flasher.exe` Windows utility installs firmware, the software that
 4. **Enter UPDATE mode.** With the radio off, hold **PTT-A** and **=** together and switch on. Release both keys when the computer symbol and **UPDATE...** appear. If the normal screen appears, release the buttons and switch off. Confirm the update key combination for your particular radio before proceeding.
 5. **Click Upgrade.** Read the confirmations. Check the file, port, radio version and battery before agreeing. The flasher contacts the radio and hands the transfer to its built-in updater, also called the loader.
 6. **Wait for the final message.** The two recorded upgrades took about **three minutes** each. The log can pause during the initial handshake. At **100%**, the PC has served the data and the radio still has to report its result. Wait for **Session complete** and check that the radio restarts.
-7. **Check the radio.** Look for **SV1TSD SM*** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
+7. **Check the radio.** Look for **SV1TSD SM3** in **Radio Info**. Check your channels, reception, scanning and both PTT assignments under controlled conditions before relying on it.
 
 **DO NOT UNPLUG THE CABLE, TURN OFF THE RADIO OR LET THE PC GO TO SLEEP DURING A WRITE. A DARK DISPLAY ALONE DOES NOT MEAN THE WRITE HAS STOPPED.**
 
@@ -195,7 +201,7 @@ The `SuperMini-Flasher.exe` Windows utility installs firmware, the software that
 
 ## Verification
 
-Each UFW is **520,704 bytes**. Use **Check file** in the flasher to check your download against the selected profile.
+Each UFW is **520,704 bytes**. The download fingerprints are in [SHA256SUMS.txt](SHA256SUMS.txt). SM3 has passed offline checks. The new AM Fix and menu changes still need testing on each radio. Use **Check file** in the flasher to check your download against the selected profile.
 
 The radios acknowledged complete SuperMini upgrades on **NRF 0.27** and **NRFB 0.05** with the RC1 flasher. Treat **NRF 0.26** and **NRFB 0.04** as experimental. A successful transfer does not verify every feature. Power Save timings and physical button assignments still need checks on individual radios.
 
